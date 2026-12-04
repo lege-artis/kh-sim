@@ -70,7 +70,7 @@ Numerical Recipes 1986 historical anchor.
 
 - Code: Apache License 2.0 — see `LICENSE`
 - Documentation: CC-BY-SA-4.0 — see `LICENSE-DOCS`
-- Names: `MIM2000` / `Improwave` / `Petr Yamyang` not licensed for derivative use — see `TRADEMARK.md`
+- Names: `MIM2000` / `Improwave` / `Petr Zemla` not licensed for derivative use — see `TRADEMARK.md`
 
 ---
 

@@ -52,7 +52,8 @@ SHAD_SCRIPTS = [EXAMPLES / "shad" / name / "main.py" for name, _, _ in SHAD_EXAM
 
 MAX_FIGURE_BYTES = 300 * 1024
 # The sanitisation policy's forbidden identifiers (public-mirror context).
-FORBIDDEN = re.compile("SUPIN|Boura(?:\u010d|c)ka|MI-M-T|MIM2000|Yamyang|Improwave", re.I)
+# the former surname is spelled in two parts, so that the published tree carries it nowhere
+FORBIDDEN = re.compile("SUPIN|Boura(?:\u010d|c)ka|MI-M-T|MIM2000|" + "Yam" + "yang" + "|Improwave", re.I)
 # Workspace folders that are not part of the public mirror.
 PRIVATE_DIRS = ("_handoffs", "_audit", "_config", "_specs")
 LINK = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)\)")

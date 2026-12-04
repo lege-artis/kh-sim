@@ -29,8 +29,8 @@ If you discover a security issue that would affect a user running kh-sim in a
 networked or shared environment, please report it privately before opening a
 public issue.
 
-**Contact:** petr.yamyang@gmail.com  
-**Subject line:** `[kh-sim SECURITY] <brief description>`
+**Contact:** private vulnerability reporting on GitHub: the Security tab of this repository, *Report a vulnerability* (https://github.com/lege-artis/kh-sim/security/advisories/new).  
+**Title:** `[kh-sim SECURITY] <brief description>`
 
 Expected response time: within 7 days. If the issue is confirmed, a fix or
 mitigation note will be published in the next commit and credited to the reporter

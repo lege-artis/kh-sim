@@ -13,7 +13,8 @@ comments, and any other project communication channel.
 
 ## Enforcement
 
-Violations may be reported to the project maintainer at petr.yamyang@gmail.com.
+Violations may be reported privately to the project maintainer through the Security tab of
+this repository (*Report a vulnerability*), or in an issue where privacy is not needed.
 All reports will be handled with discretion. Maintainers reserve the right to
 remove, edit, or reject contributions that do not meet this standard.
 

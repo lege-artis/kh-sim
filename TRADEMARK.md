@@ -1,6 +1,6 @@
 # Trademark and name-protection policy
 
-The names `MIM2000`, `Improwave`, and the personal name `Petr Yamyang` are
+The names `MIM2000`, `Improwave`, and the personal name `Petr Zemla` are
 protected. They may NOT be used to identify forked, modified, or derivative
 software, services, or content without prior written permission from the
 holder.
@@ -17,4 +17,5 @@ Full legal enforceability requires CZ + EU trademark registration, which is
 deferred until evidence-of-use is established via the mim2000.cz redesign
 sub-project. This declaration is the operational baseline until then.
 
-Contact: petr.yamyang@gmail.com
+Contact: a private request through the Security tab of this repository (*Report a
+vulnerability*), or an issue.

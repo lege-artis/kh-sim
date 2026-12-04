@@ -1,0 +1,27 @@
+# Citation File Format (CFF) v1.2.0 — renders as "Cite this repository" on GitHub.
+cff-version: 1.2.0
+title: "lege-artis/kh-sim: canonical reference implementation of the 2D Navier-Stokes equations for the Kelvin-Helmholtz instability"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - given-names: Petr
+    family-names: Zemla
+    orcid: "https://orcid.org/0009-0005-1977-5425"
+abstract: >-
+  Canonical reference implementation of the two-dimensional
+  incompressible Navier-Stokes equations for the Kelvin-Helmholtz
+  instability: a Python oracle and five backends (Fortran, Pascal, C++,
+  Rust, Scala) agreeing element by element on golden vectors, with
+  textbook testbeds (Michalke dispersion, forward enstrophy cascade,
+  vortex merger) and three documentation tiers.
+keywords:
+  - Kelvin-Helmholtz instability
+  - Navier-Stokes equations
+  - two-dimensional turbulence
+  - reference implementation
+  - cross-language verification
+repository-code: "https://github.com/lege-artis/kh-sim"
+url: "https://github.com/lege-artis/kh-sim"
+license: Apache-2.0
+version: 0.1.7
+date-released: 2026-12-04
